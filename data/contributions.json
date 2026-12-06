@@ -1,42 +1,7 @@
 {
   "user": "varadkokate",
-  "generated": "2026-12-05T15:45:24.979425Z",
+  "generated": "2026-12-06T15:47:00.499614Z",
   "cells": [
-    {
-      "date": "2025-11-30",
-      "level": 3,
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "level": 1,
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "level": 3,
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "level": 2,
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "level": 2,
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "level": 2,
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "level": 1,
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "level": 3,
@@ -1854,6 +1819,11 @@
     },
     {
       "date": "2026-12-05",
+      "level": 1,
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
       "level": 0,
       "count": 0
     }
@@ -1861,13 +1831,12 @@
   "stats": {
     "total": 0,
     "current_streak": 0,
-    "longest_streak": 366,
+    "longest_streak": 359,
     "best_day": {
-      "date": "2025-11-30",
+      "date": "2025-12-07",
       "count": 0
     },
     "monthly": {
-      "2025-11": 0,
       "2025-12": 0,
       "2026-01": 0,
       "2026-02": 0,
